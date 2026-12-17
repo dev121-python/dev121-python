@@ -1,4 +1,4 @@
-## Hi, I'm dev121 👋
+## Hi, I'm Divyang Mittal 👋
 
 Student who learns by building. Right now that means **quant finance**, **machine learning** and
 **security**: I pick something I don't understand yet, build it from scratch, test it, and write down
